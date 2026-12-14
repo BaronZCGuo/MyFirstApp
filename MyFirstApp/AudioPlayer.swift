@@ -323,7 +323,7 @@ struct AudioPlayerContentView: View {
                         Section {
                             Text("没有发现音乐文件")
                                 .foregroundStyle(.secondary)
-                            Text("把 mp3 放到 App 的 Documents 根目录，或 Documents/Music。然后点右上角“刷新”。")
+                            Text("把 mp3 放到 App 的 Documents 根目录，或 Documents/Music。然后点右上角\"刷新\"。")
                                 .font(.caption)
                                 .foregroundStyle(.secondary)
                         }
